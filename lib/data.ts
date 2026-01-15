@@ -1,9 +1,9 @@
 import { fetcher } from "@/api/fetcher"
 
-const BASE_URL="https://naas.isalman.dev/no"
+const BASE_URL=""
 
 export async function getRandomReason(): Promise<string> {
-    const response = await fetcher(BASE_URL, 'GET')
+    const response = await fetcher("http://naas.isalman.dev/no", 'GET')
     if (response && response.reason) {
         return response.reason
     }
